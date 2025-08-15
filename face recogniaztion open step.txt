@@ -1,0 +1,22 @@
+Frontend
+
+cd "Frontend/frontend MS/msfrontend"
+ npm start 
+
+
+
+Backend
+
+cd "Node-js server MS"
+ node index.js
+
+
+
+StreamLit
+
+
+cd face_recognition
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+streamlit run main.py
